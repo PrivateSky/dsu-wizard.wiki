@@ -15,16 +15,16 @@ Enter into checkout folder and run the following command:
 npm run install</pre>
 The Node version is checked and if is all good the installation process begins by downloading the required dependencies. Once the installation process has finished successfully, run the script:<br>
 For Linux:
-<pre> ./bin/virtualMq.sh [--port=] [--folder=] </pre>
+<pre> ./bin/virtualMq.sh [--port=8080] [--folder="../tmp"] </pre>
 For Windows:
-<pre> bin\virtualMq.bat [--port=] [--folder=]</pre>
+<pre> bin\virtualMq.bat [--port=8080] [--folder="../tmp"]</pre>
 
 The default port that will be used is 8080 and the folder is <code> ../tmp </code>.
 Once the command is executed and the virtualMq server is running, run the following command:<br>
 For Linux:
-<pre> ./bin/csbwizard.sh [--port=] [--folder=] </pre>
+<pre> ./bin/csbwizard.sh [--port=8080] [--folder="../tmp"] </pre>
 For Windows:
-<pre> bin\csbwizard.bat [--port=] [--folder=]</pre>
+<pre> bin\csbwizard.bat [--port=8080] [--folder="../tmp"]</pre>
 
 The default port that will be used is 8081 and the folder is <code> ../tmp </code>.
 = How to use CSBWizard =
