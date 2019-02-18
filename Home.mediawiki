@@ -29,9 +29,20 @@ For Windows:
 The default port that will be used is 8081 and the folder is <code> ../tmp </code>.
 = How to use CSBWizard =
 CSBWizard exposes the following API:
-
-<pre> POST /beginCSB </pre>
+== New transaction ==
 Creates a new transaction and returns it's ID to be used in subsequent requests.
+*URL
+::<code>/beginCSB</code>
+*Method
+::<code>POST</code>
+*URL Params
+::<code>none</code>
+*Data Params
+::<code>none</code>
+*Success Response
+**Code:200
+**Content-Type: <code>text/plain</code>
+**Content: <code>#transaction_id</code>
 ----
 <pre> POST /addBackup/:transactionID </pre>
 Accepts in body a base url (ex: http://localhost:8080) as <code>text/plain</code> to a virtualMQ server where it will send backups once the build csb command will be called.
