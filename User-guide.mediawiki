@@ -1,0 +1,41 @@
+= Prerequisites =
+
+Install or update '''Node''' to version '''8.x.x''' or newer.
+
+= Install and start a CSBWizard Node =
+
+First of all, create a local clone of the PrivateSky Github project:
+
+<pre>git clone https://github.com/PrivateSky/privatesky</pre>
+Enter into checkout folder and run the following command:
+
+<pre>cd privatesky
+npm run install</pre>
+The Node version is checked and if is all good the installation process begins by downloading the required dependencies. Once the installation process has finished successfully, run the script:<br>
+For Linux:
+<pre> ./bin/virtualMq.sh [--port=] [--folder=] </pre>
+For Windows:
+<pre> bin\virtualMq.bat [--port=] [--folder=]</pre>
+
+The default port that will be used is 8080 and the folder is <code> ../tmp </code>.
+Once the command is executed and the virtualMq server is running, run the following command:<br>
+For Linux:
+<pre> ./bin/csbwizard.sh [--port=] [--folder=] </pre>
+For Windows:
+<pre> bin\csbwizard.bat [--port=] [--folder=]</pre>
+
+The default port that will be used is 8081 and the folder is <code> ../tmp </code>.
+= How to use CSBWizard =
+CSBWizard exposes the following API:
+
+<pre> POST /beginCSB </pre>
+Creates a new transaction and returns it's ID to be used in subsequent requests.
+----
+<pre> POST /addBackup/:transactionID </pre>
+Accepts in body a base url (ex: http://localhost:8080) as <code>text/plain</code> to a virtualMQ server where it will send backups once the build csb command will be called.
+----
+<pre> POST /attachFile/:transactionID/:fileAlias </pre>
+Accepts in body a file as <code>application/octet-stream</code> and saves with with the given alias.
+----
+<pre> POST /buildCSB/:transactionID </pre>
+Sends the created CSB to the backups provided previously and return the SEED used to encrypt it
