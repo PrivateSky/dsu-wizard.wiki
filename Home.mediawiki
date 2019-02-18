@@ -27,7 +27,7 @@ For Windows:
 <pre> bin\csbwizard.bat [--port=8080] [--folder="../tmp"]</pre>
 
 The default port that will be used is 8081 and the folder is <code> ../tmp </code>.
-= How to use CSBWizard =
+= CSBWizard API=
 CSBWizard exposes the following API:
 == New transaction ==
 Creates a new transaction and returns it's ID to be used in subsequent requests.
