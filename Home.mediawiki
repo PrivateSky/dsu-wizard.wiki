@@ -100,7 +100,7 @@ Sends the created CSB to the backups provided previously and return the SEED use
 ::<code>transactionId=[alphanumeric]</code>
 
 *'''Data Params'''
-::<code>none</code>
+::<code>None</code>
 
 *'''Success Response'''
 **Code: 200 OK
