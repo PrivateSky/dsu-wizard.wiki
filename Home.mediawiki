@@ -109,5 +109,5 @@ Sends the created CSB to the provided backups and returns the SEED used to encry
 **Code: 200 OK
 **Content-Type: <code>text/plain</code>
 **Content: <code>#SEED</code>
-= Demo web =
-In order to show how the CSBWizard API is used, a web application can be accessed at [http://localhost:8081]
+= Demo web application =
+In order to show how the CSBWizard API is used, a web application can be accessed at [http://localhost:8081/web/index.html]
