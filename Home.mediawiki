@@ -87,7 +87,7 @@ Attaches a reference with specified name to the resulting CSB from current trans
 **Reason: A file with the same <code>#fileAlias</code> already exists
 
 == Build CSB ==
-Sends the created CSB to the backups provided previously and return the SEED used to encrypt it.
+Sends the created CSB to the provided backups and returns the SEED used to encrypt it. Also, the SEED of the created CSB is sent to a remote channel for future retrieval. 
 
 *'''URL'''
 ::<code>/buildCSB/:transactionId/</code>
@@ -100,7 +100,9 @@ Sends the created CSB to the backups provided previously and return the SEED use
 ::<code>transactionId=[alphanumeric]</code>
 
 *'''Data Params'''
-::<code>None</code>
+::<code>URL=[alphanumeric]</code>
+::<code>Channel=[alphanumeric]</code>
+
 
 *'''Success Response'''
 **Code: 200 OK
