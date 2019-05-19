@@ -2,7 +2,7 @@ __TOC__
 
 = Prerequisites =
 
-Install or update '''Node''' to version '''8.x.x''' or newer.
+Install or update '''Node''' to version '''10.15.3''' or newer.
 
 = Install and start a CSBWizard Node =
 
