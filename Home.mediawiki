@@ -11,7 +11,7 @@ Build the dockerfile into a Docker container image
 <pre>./build.sh</pre>
 Start a new container based on local Docker container image already built
 <pre>./start.sh</pre>
-After the start process successful,access demo web application found at [http://localhost:80/web/index.html]
+After the start process successful,access demo web application found at [http://localhost:90/web/index.html]
 
 = Install and start a CSBWizard Node =
 == Prerequisites ==
