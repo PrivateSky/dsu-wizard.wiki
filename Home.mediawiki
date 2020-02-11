@@ -1,5 +1,5 @@
 __TOC__
-= Install and start using CSBWizard from Docker =
+= Install and start using CSBWizard from Docker (recommended) =
 == Prerequisites ==
 Proper Docker installed and configured
 == Install process ==
@@ -16,7 +16,7 @@ After the start process successful,access demo web application found at [http://
 = Install and start a CSBWizard Node =
 == Prerequisites ==
 
-Install or update '''Node''' to version '''10.15.3''' or newer.
+Install or update '''Node''' to version '''12.14.0''' or newer.
 == Install process ==
 First of all, create a local clone of the PrivateSky Github project:
 
