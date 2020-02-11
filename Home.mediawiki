@@ -1,11 +1,23 @@
 __TOC__
-
-= Prerequisites =
-
-Install or update '''Node''' to version '''10.15.3''' or newer.
+= Install and start using CSBWizard from Docker =
+== Prerequisites ==
+Proper Docker installed and configured
+== Install process ==
+First of all, create a local clone of PrivateSky CSB-Wizard project locally
+<pre>git clone https://github.com/PrivateSky/csb-wizard</pre>
+Enter into checkout project and find the dockerfile
+<pre>cd csb-wizard/docker</pre>
+Build the dockerfile into a Docker container image
+<pre>./build.sh</pre>
+Start a new container based on local Docker container image already built
+<pre>./start.sh</pre>
+After the start process successful,access demo web application found at [http://localhost:80/web/index.html]
 
 = Install and start a CSBWizard Node =
+== Prerequisites ==
 
+Install or update '''Node''' to version '''10.15.3''' or newer.
+== Install process ==
 First of all, create a local clone of the PrivateSky Github project:
 
 <pre>git clone https://github.com/PrivateSky/privatesky</pre>
